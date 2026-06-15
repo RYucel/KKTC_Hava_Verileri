@@ -1,0 +1,6 @@
+{
+  "name": "Nicosia Weather Data Downloader",
+  "description": "A web application to fetch, display, and analyze historical monthly temperature and rainfall data for Nicosia, Cyprus using the Open-Meteo API and Gemini for analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
